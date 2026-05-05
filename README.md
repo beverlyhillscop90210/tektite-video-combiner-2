@@ -6,7 +6,7 @@ Standalone ComfyUI custom node variant with a new class name so it can be instal
 - `Tektite Video Combiner 2.0`
 
 ## Key Features
-- Dynamic `clip1..clipN` inputs (autogrow)
+- `clip1..clip64` inputs
 - Accepts videos and image sequences
 - Preserves input slot order (`clip1`, `clip2`, ...)
 - Wait/poll logic with timeout and stable polls
@@ -23,4 +23,4 @@ Standalone ComfyUI custom node variant with a new class name so it can be instal
 3. Add node: `Tektite Video Combiner 2.0`
 
 ## Notes
-- This package intentionally uses a different backend class (`TektiteVideoCombiner2`) and frontend extension id (`tektite.video.combiner.v2.autogrow`).
+- This package intentionally uses a different backend class (`TektiteVideoCombiner2`) so it can live next to older versions.
